@@ -4,7 +4,7 @@ I’m a Data Science student with a strong foundation in Psychological Science, 
 
 I create projects here to improve my skills and keep learning. I enjoy finding patterns in messy datasets and exploring the human questions behind the numbers.
 
-🌐 **Portfolio:** [personal-website.prasadayush929.workers.dev](https://personal-website.prasadayush929.workers.dev/)
+🌐 **Portfolio:** [itsme.ayushprasad.workers.dev/](https://itsme.ayushprasad.workers.dev/)
 💼 **LinkedIn:** [ayush-prasad](https://www.linkedin.com/in/ayush-prasad-0b894427a/)
 
 ---
