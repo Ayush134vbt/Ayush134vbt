@@ -9,7 +9,7 @@
 
 ## 👋 Hi there, I’m Ayush
 
-I’m a Data Science student with a strong foundation in Psychological Science, based in Wellington, New Zealand.
+I’m a Data Analyst with a strong foundation in Psychological Science, based in Wellington, New Zealand.
 
 I create projects here to improve my skills and keep learning. I enjoy finding patterns in messy datasets and exploring the human questions behind the numbers.
 
