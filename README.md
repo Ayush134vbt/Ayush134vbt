@@ -34,8 +34,8 @@ const ayush = {
 
 | Project | What I did | Tools |
 |---|---|---|
-| **FIU-Style Transaction Monitoring Pipeline**<br>🚧 *In progress* | Building a pipeline to flag suspicious money movements in synthetic bank data. So far I've loaded and quality-checked about 5.1 million transactions and built typed tables of known laundering patterns. Detection rules come next | T-SQL, SQL Server, GitHub Codespaces |
-| **NBA Injury Analysis** | Turned 27,105 transaction records into 5,648 injury events with a known body part. Ankle and knee were a near-tie for most common, and recording changes meant the long-term trend couldn't be settled | Excel, PivotTables |
+| [**FIU-Style Transaction Monitoring Pipeline**](https://github.com/Ayush134vbt/fiu_transaction_monitoring-)<br>🚧 *In progress* | Building a pipeline to flag suspicious money movements in synthetic bank data. So far I've loaded and quality-checked about 5.1 million transactions and built typed tables of known laundering patterns. Detection rules come next | T-SQL, SQL Server, GitHub Codespaces |
+| [**NBA Injury Analysis**](https://github.com/Ayush134vbt/nba_injuries_2010-2020) | Turned 27,105 transaction records into 5,648 injury events with a known body part. Ankle and knee were a near-tie for most common, and recording changes meant the long-term trend couldn't be settled | Excel, PivotTables |
 | [**E-commerce SQL Analysis**](https://github.com/Ayush134vbt/ecommerce_sql_analysis) | Analysed about 100,000 Olist orders, built a three-page Power BI dashboard, and looked at sales, customer repeat rates and late deliveries | SQL, PostgreSQL, VS Code, Power BI |
 | [**Bike Sharing Demand Analysis**](https://github.com/Ayush134vbt/bike_sharing_demand_analysis) | Modelled hourly bike rentals with linear, Poisson and negative binomial regression. Poisson cut error (MAE) by about 39% against the baseline | Python, pandas, statsmodels |
 
