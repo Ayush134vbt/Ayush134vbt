@@ -45,7 +45,7 @@ Looking for data analyst internships and graduate roles for 2027.
 
 <img src="outside.svg" alt="Outside of data" height="52">
 
-You'll find me at the gym, playing football, or watching a show or anime.
+You'll find me at the gym, reading on kindle or playing football. 
 
 **Fun facts**
 - I love eating food, it's my favourite social activity 🍽️
